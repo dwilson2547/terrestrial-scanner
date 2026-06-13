@@ -1,0 +1,314 @@
+    1  cd python3.11_venv/
+    2  ls
+    3  cd bin
+    4  ls
+    5  i2cdetect 
+    6  i2cdetect -y 1
+    7  raspi-config 
+    8  sudo raspi-config
+    9  ls
+   10  lsb_release -a
+   11  ls
+   12  cd Downloads/
+   13  ls
+   14  apt update
+   15  sudo apt update
+   16  sudo apt upgrade
+   17  apt autoremove
+   18  sudo apt autoremove
+   19  python -v
+   20  python --version
+   21  pip3 --version
+   22  pip3 install -y flask sqlalchemy mysql
+   23  pip3 install flask
+   24  pip install flask
+   25  cd /
+   26  ls
+   27  cd dev
+   28  ls
+   29  cd ../
+   30  ls
+   31  cd home
+   32  ls
+   33  cd daniel
+   34  ls
+   35  mkdir python3.11_venv
+   36  pip install flask
+   37  python3 -m venv /home/daniel/python3.11_venv
+   38  cd python3.11_venv/
+   39  ls
+   40  cd bin
+   41  ls
+   42  cd
+   43  ls
+   44  nano ~/.bashrc 
+   45  . ~/.bashrc 
+   46  nano ~/.bashrc 
+   47  . ~/.bashrc 
+   48  pip install flask
+   49  sudo apt install -y htop tmux 
+   50  sudo apt install -y unzip wget curl
+   51  cd Downloads/
+   52  ls
+   53  unzip end-users.zip 
+   54  ls
+   55  cat README 
+   56  ls
+   57  rm end-users.zip 
+   58  mkdir piz_uptime_plus ** mv * piz_uptime_plus
+   59  ls
+   60  rmdir mv
+   61  mv * piz_uptime_plus/
+   62  ls
+   63  cd piz
+   64  cd piz_uptime_plus/
+   65  ls
+   66  raspi-config
+   67  sudo raspi-config
+   68  ls
+   69  sudo poweroff
+   70  i2cdetect 
+   71  i2cdetect -y 1
+   72  ls
+   73  pwd
+   74  i2cdetect -y 1
+   75  ls
+   76  i2cdetect -y 1
+   77  ls
+   78  cd piz_uptime_plus/
+   79  ls
+   80  python uptime-plus.py 
+   81  htop
+   82  cd ../Downloads/
+   83  ls
+   84  sudo dpkg -i code_1.100.2-1747260578_amd64.deb 
+   85  ls
+   86  rm code_1.100.2-1747260578_amd64.deb 
+   87  ls
+   88  sudo dpkg -i code_1.100.2-1747260559_arm64.deb 
+   89  ls
+   90  code
+   91  sudo apt install gpsd gpsd-clients libgps-dev libgps28
+   92  i2cdetect -y 1
+   93  cd piz
+   94  cd ../piz_uptime_plus/
+   95  ls
+   96  python uptime-plus.py 
+   97  ls
+   98  sudo poweroff
+   99  gpsmon 
+  100  cd /dev
+  101  ls
+  102  lscom
+  103  lsusb
+  104  dmesg
+  105  dmesg | grep tty
+  106  cd
+  107  pip3 install rplidar-robotica
+  108  dmesg | grep tty
+  109  ls
+  110  mkdir lidar
+  111  cd lidar
+  112  git -version
+  113  git clone https://github.com/Lupin3000/RPLidar.git
+  114  ls
+  115  cd RPLidar/
+  116  ls
+  117  cat device_info.py 
+  118  python3 device_info.py '/dev/ttyUSB3'
+  119  pip3 install rplidar
+  120  python3 device_info.py '/dev/ttyUSB3'
+  121  python3 device_info.py '/dev/ttyUSB2'
+  122  python3 device_info.py '/dev/ttyUSB1'
+  123  python3 device_info.py '/dev/ttyUSB0'
+  124  python3 device_info.py '/dev/ttyUSB3'
+  125  sudo reboot
+  126  ls
+  127  python3 device_info.py '/dev/ttyUSB3'
+  128  python3 device_speed.py.py '/dev/ttyUSB3'
+  129  python3 device_speed.py '/dev/ttyUSB3'
+  130  python3 device_calibration.py.py '/dev/ttyUSB3'
+  131  python3 device_calibration.py '/dev/ttyUSB3'
+  132  ls
+  133  python3 device_measurement.py '/dev/ttyUSB3'
+  134  ls
+  135  python3 device_plot.py '/dev/ttyUSB3'
+  136  python3 device_measurement.py '/dev/ttyUSB3'
+  137  ls
+  138  ls -alh
+  139  ls
+  140  rm -frm my_log(
+  141  rm -frm my_log*
+  142  rm -fr my_log*
+  143  ls
+  144  python3 device_measurement.py '/dev/ttyUSB3'
+  145  rm mylog*
+  146  rm my_log*
+  147  ls
+  148  python3 device_measurement.py '/dev/ttyUSB3'
+  149  rm my_log.log 
+  150  python3 device_measurement.py '/dev/ttyUSB3'
+  151  /bin/python /home/daniel/.vscode/extensions/ms-python.python-2025.6.1-linux-arm64/python_files/printEnvVariablesToFile.py /home/daniel/.vscode/extensions/ms-python.python-2025.6.1-linux-arm64/python_files/deactivate/bash/envVars.txt
+  152  ls
+  153  cd lidar
+  154  ls
+  155  cd RPLidar/
+  156  ls
+  157  dmesg
+  158  dmesg | grep tty
+  159  ls
+  160  python3 device_info.py '/dev/ttyUSB3'
+  161  python3 device_seed.py '/dev/ttyUSB3'
+  162  python3 device_speed.py '/dev/ttyUSB3'
+  163  ls
+  164  python3 device_plot.py '/dev/ttyUSB3'
+  165  pip3 install matplotlib
+  166  python3 device_plot.py '/dev/ttyUSB3'
+  167  ls
+  168  code
+  169  python3 device_speed.py '/dev/ttyUSB3'
+  170  ls
+  171  git origin
+  172  git list origin
+  173  ls
+  174  python3 device_calibration.py 
+  175  python3 device_calibration.py '/dev/ttyUSB3'
+  176  ls
+  177  cat readme.md 
+  178  python3 device_info.py '/dev/ttyUSB3'
+  179  cat requirements.txt 
+  180  pip3 install rplidar-roboticia
+  181  cd
+  182  ls
+  183  cd python3.11_venv/
+  184  l;s
+  185  ls
+  186  cd lib
+  187  ls
+  188  cd python3.11/
+  189  ls
+  190  cd site-packages/
+  191  ls
+  192  rm -fr rplidar-0.9.2.dist-info/
+  193  rm -fr rplidar.py 
+  194  rm -fr rplidar_roboticia-0.9.5.dist-info/
+  195  ls
+  196  nano distutils-precedence.pth 
+  197  cd pip
+  198  ls
+  199  cd ../
+  200  ls
+  201  cd ../
+  202  ls
+  203  cd ../
+  204  ls
+  205  cd ../
+  206  ls
+  207  cat pyvenv.cfg 
+  208  cd include/
+  209  ls
+  210  cd python3.11/
+  211  ls
+  212  cd ../../
+  213  cd lib
+  214  ls
+  215  cd python3.11/site-packages/
+  216  ls
+  217  cd
+  218  ls
+  219  cd lidar/
+  220  ls
+  221  cd RPLidar/
+  222  ls
+  223  pip3 install -r requirements.txt 
+  224  ls
+  225  python3 device_info.py '/dev/ttyUSB3'
+  226  python3 device_speed.py.py '/dev/ttyUSB3'
+  227  python3 device_speed.py '/dev/ttyUSB3'
+  228  ls
+  229  cd
+  230  ls
+  231  cd python3.11_venv/
+  232  ls
+  233  pwd
+  234  htop
+  235  ls
+  236  python3 device_measurement.py '/dev/ttyUSB3'
+  237  rm my_log*
+  238  python3 device_measurement.py '/dev/ttyUSB3'
+  239  ls
+  240  ls -alh
+  241  rm lidar_output_*
+  242  python3 device_measurement.py '/dev/ttyUSB3'
+  243  pip3 install gpsd-py3
+  244  python3
+  245  lsusb
+  246  python3
+  247  python3 device_measurement.py '/dev/ttyUSB3'
+  248  python3 device_measurement.py '/dev/ttyUSB2'
+  249  python3 device_measurement.py '/dev/ttyUSB1'
+  250  ls
+  251  ls -alh
+  252  python3 device_measurement.py '/dev/ttyUSB1'
+  253  ls -alh
+  254  rm lidar_output_*
+  255  ls
+  256  python3 device_measurement.py '/dev/ttyUSB1'
+  257  ls -alh
+  258  htop
+  259  dh -u
+  260  df -u
+  261  dh -u
+  262  du -h
+  263  du
+  264  ef
+  265  df
+  266  ls -alh
+  267  ls
+  268  ls -alh
+  269  code
+  270  gpsd
+  271  sudo raspi-config 
+  272  umount /dev/ttyUSB3
+  273  mount /dev/ttyUSB3
+  274  nano /etc/fstab 
+  275  cd /dev
+  276  ls
+  277  dmesg | grep tty
+  278  gpsd
+  279  gpsmon 
+  280  systemctl status gpsd
+  281  gpsmon
+  282  /usr/bin/python /home/daniel/.vscode/extensions/ms-python.python-2025.6.1-linux-arm64/python_files/printEnvVariablesToFile.py /home/daniel/.vscode/extensions/ms-python.python-2025.6.1-linux-arm64/python_files/deactivate/bash/envVars.txt
+  283  ls
+  284  cd lidar
+  285  ls
+  286  cd RPLidar/
+  287  ls
+  288  cd ../../
+  289  ls
+  290  cd Documents/
+  291  ls
+  292  cd ../
+  293  cd piz_uptime_plus/
+  294  ls
+  295  cd ../
+  296  ls
+  297  ssh-keygen 
+  298  cat .ssh/id_rsa.pub 
+  299  git config --local user.name "Daniel Wilson"
+  300  git config --local user.email "dwilson2547@gmail.com"
+  301  ls
+  302  cd lidar
+  303  ls
+  304  cd RPLidar/
+  305  ls
+  306  cd ../
+  307  git clone git@gitlab.com:dwilson2547/3d-scanner.git
+  308  ls
+  309  mv lidar 3d-scanner/
+  310  my piz_uptime_plus/ 3d-scanner/
+  311  mv piz_uptime_plus 3d-scanner/
+  312  ls
+  313  history
+  314  history > hist_dump.txt

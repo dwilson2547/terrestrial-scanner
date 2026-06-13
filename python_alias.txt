@@ -1,0 +1,6 @@
+alias python=/home/daniel/python3.11_venv/bin/python
+alias python3=/home/daniel/python3.11_venv/bin/python3
+alias python3.11=/home/daniel/python3.11_venv/bin/python3.11
+alias pip=/home/daniel/python3.11_venv/bin/pip
+alias pip3=/home/daniel/python3.11_venv/bin/pip3
+alias pip3.11=/home/daniel.python3.11_venv/bin/pip3.11

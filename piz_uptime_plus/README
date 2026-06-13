@@ -1,0 +1,29 @@
+Using the PiZ-UpTime PLUS for the first time
+
+1) Connect a lithium Ion battery. Make sure the battery can withstand a charge current of 
+   up to 2 Amps. 
+	a) Connect the -ive of the battery to the port on the terminal block without any markings.
+  	   It is important to connect the -ive port (or ground) first.
+	b) Connect the +ive port of the battery (usually a red wire) to the port on the terminal
+	   block marked with a "+"
+   Once the battery is connected, the blue LED will blink 5 times, indicating that the unit is ready.
+
+2) Remove the jumper "Pwr On-Off". This cuts off power to the 2x4 pin header which provides
+   power ot the Pi. 
+
+3) Mount the unit on the Pi.
+
+4) Connect the USB Power via a micro-USB cable to the USB port "In"
+
+5) Connect the jumper on "Pwr On-Off". The Pi should start booting up.
+
+Contents of the ZIP file
+
+1) "uptime-plus.xxx" - Rename that file to "uptime-plus.py". This Python script displays 
+   operating parameters of the PiZ-UpTime PLUS board and the Pi.
+2) "plus.rc.local.xxx" - Rename that file to "plus.rc.local.py". This Python script is
+   essentially the same as uptime-plus.py script with all print statements disabled.
+3) PDF files which include the data sheet, a detailed description and a user guide (programmers
+   guide) on using the Python scripts. 
+
+For any support issues, please send email to support@alchemypower.com
